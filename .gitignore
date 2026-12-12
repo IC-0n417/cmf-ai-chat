@@ -1,0 +1,17 @@
+.build/
+dist/
+**/target/
+**/.gradle/
+**/.kotlin/
+**/build/
+**/.idea/
+**/__pycache__/
+*.iml
+local.properties
+.env
+.env.*
+*.apk
+*.wp2app
+*.jks
+*.keystore
+captures/

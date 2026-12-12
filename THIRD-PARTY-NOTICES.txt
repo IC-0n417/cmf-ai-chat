@@ -1,0 +1,39 @@
+FMC Watch SDK
+https://github.com/fmctools/cmf-watch-sdk/tree/cccaf794a372f98ec223ffa6f25db0960cb1c1c6
+
+MIT License
+
+Copyright (c) 2026 Egor Kolesnikov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Gradle Wrapper 8.14.3 (source distribution)
+Copyright the original authors. Licensed under Apache License 2.0.
+https://github.com/gradle/gradle/tree/v8.14.3
+
+Kotlin standard library 2.1.20 (Android APK)
+Copyright JetBrains and Kotlin contributors. Licensed under Apache License 2.0.
+https://github.com/JetBrains/kotlin/tree/v2.1.20
+
+Rust core and compiler-builtins (watch package)
+Copyright the Rust Project Developers and contributors. Available under Apache License 2.0 or MIT.
+https://github.com/rust-lang/rust
+https://github.com/rust-lang/compiler-builtins
+
+A copy of the Apache License 2.0 accompanies this notice as Apache-2.0.txt.

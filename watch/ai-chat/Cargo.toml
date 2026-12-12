@@ -1,0 +1,11 @@
+[package]
+name = "ai-chat"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+cmf-wp2-app = { path = "../../cmf-wp2-app" }
+
+[[bin]]
+name = "ai-chat"
+bench = false
